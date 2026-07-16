@@ -1,2 +1,3 @@
 console.log("Hello. This file runs.")
-console.log(500 + 444)
+console.log(123 + 456 + 789)
+console.log(-444)
